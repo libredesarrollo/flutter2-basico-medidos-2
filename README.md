@@ -1,16 +1,47 @@
-# medidas_02
+# Medidor de Unidades - Flutter
 
-A new Flutter project.
+Este es un proyecto de ejemplo desarrollado como parte del aprendizaje de **Flutter**, enfocado en la creación de una aplicación funcional para la conversión de unidades de medida (longitud y peso).
 
-## Getting Started
+## 📚 Recurso de Aprendizaje
 
-This project is a starting point for a Flutter application.
+Este proyecto complementa el material del libro:
+👉 **[Primeros Pasos con Flutter](https://www.desarrollolibre.net/libros/primeros-pasos-flutter)**
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+## 🚀 Características
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Conversión de Longitud:** Metros, Kilómetros, Pies, Millas.
+- **Conversión de Peso:** Gramos, Kilogramos, Libras, Onzas.
+- **Interfaz Intuitiva:** Selección mediante menús desplegables (`DropdownButton`).
+- **Cálculos en Tiempo Real:** Fórmulas integradas para obtener resultados instantáneos.
+
+## 🛠️ Tecnologías Utilizadas
+
+- [Flutter](https://flutter.dev/) - Framework de UI.
+- [Dart](https://dart.dev/) - Lenguaje de programación.
+
+## 📦 Instalación y Uso
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone <url-del-repositorio>
+   ```
+
+2. **Obtener dependencias:**
+   ```bash
+   flutter pub get
+   ```
+
+3. **Ejecutar la aplicación:**
+   ```bash
+   flutter run
+   ```
+
+## 📄 Estructura del Proyecto
+
+- `lib/main.dart`: Contiene toda la lógica de la aplicación y la interfaz de usuario en un solo archivo, ideal para entender los fundamentos de `StatefulWidget` y manejo de estados simples.
+
+---
+
+Desarrollado con ❤️ para la comunidad de **Desarrollo Libre**.

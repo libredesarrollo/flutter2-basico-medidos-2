@@ -60,81 +60,66 @@ class _MyAppState extends State<MyApp> {
 
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(
-          title: Text("Medidor app 2"),
-        ),
+        appBar: AppBar(title: Text("Medidor app 2")),
         body: SingleChildScrollView(
           child: Container(
             padding: EdgeInsets.symmetric(vertical: 15.0, horizontal: 8),
             child: Column(
               children: [
                 Text("Valor", style: labelStyle),
-                SizedBox(
-                  height: 8,
-                ),
+                SizedBox(height: 8),
                 TextField(
                   controller: valueController,
                   decoration: InputDecoration(
-                      hintText: "Valor Inicial",
-                      contentPadding: EdgeInsets.all(8)),
+                    hintText: "Valor Inicial",
+                    contentPadding: EdgeInsets.all(8),
+                  ),
                 ),
-                SizedBox(
-                  height: 8,
-                ),
+                SizedBox(height: 8),
                 Text("De", style: labelStyle),
-                SizedBox(
-                  height: 8,
-                ),
+                SizedBox(height: 8),
                 DropdownButton<String>(
-                    isExpanded: true,
-                    value: _startM,
-                    items: _measure.map((m) {
-                      return DropdownMenuItem(
-                          value: m,
-                          child: Padding(
-                            padding: const EdgeInsets.all(8.0),
-                            child: Text(
-                              m,
-                              style: measureStyle,
-                            ),
-                          ));
-                    }).toList(),
-                    onChanged: (value) {
-                      setState(() {
-                        _startM = value!;
-                        _startI = _measure.indexOf(_startM);
-                      });
-                    }),
-                SizedBox(
-                  height: 8,
+                  isExpanded: true,
+                  value: _startM,
+                  items: _measure.map((m) {
+                    return DropdownMenuItem(
+                      value: m,
+                      child: Padding(
+                        padding: const EdgeInsets.all(8.0),
+                        child: Text(m, style: measureStyle),
+                      ),
+                    );
+                  }).toList(),
+                  onChanged: (value) {
+                    setState(() {
+                      _startM = value!;
+                      _startI = _measure.indexOf(_startM);
+                    });
+                  },
                 ),
+                SizedBox(height: 8),
                 Text("Para", style: labelStyle),
-                SizedBox(
-                  height: 8,
-                ),
+                SizedBox(height: 8),
                 DropdownButton<String>(
-                    value: _endM,
-                    isExpanded: true,
-                    items: _measure.map((m) {
-                      return DropdownMenuItem(
-                          value: m,
-                          child: Padding(
-                            padding: const EdgeInsets.all(8.0),
-                            child: Text(
-                              m,
-                              style: measureStyle,
-                            ),
-                          ));
-                    }).toList(),
-                    onChanged: (value) {
-                      setState(() {
-                        _endM = value!;
-                        _endI = _measure.indexOf(_endM);
-                      });
-                    }),
-                SizedBox(
-                  height: 8,
+                  value: _endM,
+                  isExpanded: true,
+                  items: _measure.map((m) {
+                    return DropdownMenuItem(
+                      value: m,
+                      child: Padding(
+                        padding: const EdgeInsets.all(8.0),
+                        child: Text(m, style: measureStyle),
+                      ),
+                    );
+                  }).toList(),
+                  onChanged: (value) {
+                    setState(() {
+                      _endM = value!;
+                      _endI = _measure.indexOf(_endM);
+                    });
+                  },
                 ),
+                SizedBox(height: 8),
                 MaterialButton(
                   onPressed: () {
                     try {
@@ -155,11 +140,9 @@ class _MyAppState extends State<MyApp> {
                   },
                   child: Text("Convertir"),
                 ),
-                //Spacer(),
 
-                SizedBox(
-                  height: 20,
-                ),
+                //Spacer(),
+                SizedBox(height: 20),
 
                 Text("res: $endValue", style: labelStyle),
               ],
